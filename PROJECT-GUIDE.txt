@@ -1,0 +1,19 @@
+PULSEBOARD PROJECT — QUICK START
+
+1. Install Node.js LTS (20.9 or newer) from https://nodejs.org/
+2. Extract this ZIP.
+3. Open the extracted ai-business-analytics-dashboard folder in VS Code.
+4. Open Terminal > New Terminal.
+5. Run: npm install
+6. Run: npm run dev
+7. Visit: http://localhost:3000
+
+The dashboard works with sample data without an AI key.
+To enable AI:
+- Copy .env.example to .env.local
+- Add GEMINI_API_KEY=your_key
+- Restart npm run dev
+
+Keep .env.local private. Never upload it to GitHub or share the key in chat.
+
+This is a starter/demo, not a finished production system. It does not yet include real authentication, a database, production authorization, automated tests or CI/CD.
